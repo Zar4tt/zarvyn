@@ -68,6 +68,11 @@ publicados antes de qualquer código de produção.
 | Infraestrutura como código                             | Não iniciada              |
 | Pipeline de CI/CD                                      | Não iniciado              |
 
+**Primeiro componente implementado.** O [zarvyn-enterprise](https://github.com/Zar4tt/zarvyn-enterprise)
+é um serviço em funcionamento que coloca em prática os requisitos de isolamento entre
+inquilinos e de auditoria descritos acima, com testes próprios, verificação por mutação
+e um exercício de recuperação.
+
 ## Modelo de segurança
 
 Segurança é desenhada antes do código, não adicionada depois. O modelo de ameaças
@@ -230,4 +235,4 @@ Licenciado sob a Apache License 2.0. Veja [LICENSE](LICENSE).
 
 ## Autor
 
-**Luan Thales** — Cloud Security Specialist · [LinkedIn](https://www.linkedin.com/in/luanthales) · [GitHub](https://github.com/zar4t)
+**Luan Thales** — Cloud Security Specialist · [LinkedIn](https://www.linkedin.com/in/luanthales) · [GitHub](https://github.com/Zar4tt)

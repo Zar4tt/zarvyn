@@ -67,6 +67,10 @@ any production code is written.
 | Infrastructure as Code                     | Not started              |
 | CI/CD pipeline                             | Not started              |
 
+**First implemented component.** [zarvyn-enterprise](https://github.com/Zar4tt/zarvyn-enterprise)
+is a running service that puts the tenant-isolation and audit requirements above into
+practice, with its own tests, mutation checks and a recovery drill.
+
 ## Security Model
 
 Security is designed before code, not added after. The current threat model
@@ -225,4 +229,4 @@ Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
 
 ## Author
 
-**Luan Thales** — Cloud Security Specialist · [LinkedIn](https://www.linkedin.com/in/luanthales) · [GitHub](https://github.com/zar4t)
+**Luan Thales** — Cloud Security Specialist · [LinkedIn](https://www.linkedin.com/in/luanthales) · [GitHub](https://github.com/Zar4tt)
